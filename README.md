@@ -1,11 +1,10 @@
 # Simple Garden Watering System
 
-``` My Hunter garden watering system was damaged. Instead of replacing it, I thought I would take on the challenge of building one myself. How hard could it be???
-
+My Hunter garden watering system was damaged. Instead of replacing it, I thought I would take on the challenge of building one myself. How hard could it be???
 Well here is the fruits of my labour. I did have help from GitHub Co-Pilot, which made the job easier.
 
 No guarantees given!
-```
+
 
 **Autonomous Raspberry Pi Pico garden watering controller with 4 stations, RTC scheduling, logging, and safety features.**
 
